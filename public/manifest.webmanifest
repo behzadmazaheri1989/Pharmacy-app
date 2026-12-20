@@ -1,0 +1,11 @@
+{
+  "name": "داروخانه‌من",
+  "short_name": "داروخانه‌من",
+  "description": "سامانه مدیریت فروش، خرید و انبارداروی داروخانه",
+  "start_url": "/Pharmacy/dashboard/",
+  "display": "standalone",
+  "background_color": "#f3f7f5",
+  "theme_color": "#147d69",
+  "lang": "fa",
+  "dir": "rtl"
+}
